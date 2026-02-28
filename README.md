@@ -34,8 +34,8 @@ Before you begin, ensure you have the following installed:
 
 ### 1. Clone & Environment
 ```bash
-git clone git@github.com:boussas/streaming.git
-cd streaming
+git clone https://github.com/Hamza-br/EduStream.git
+cd EduStream
 ```
 
 ### 2. Launch Infrastructure
@@ -86,9 +86,9 @@ After seeding, you can use these credentials to log in:
 
 | Role | Email | Password |
 | :--- | :--- | :--- |
-| **Admin** | `admin@streaming.local` | `password123` |
-| **Teacher** | `teacher@streaming.local` | `password123` |
-| **Student** | `student@streaming.local` | `password123` |
+| **Admin** | `admin@edustream.com` | `password123` |
+| **Teacher** | `teacher1@edustream.com` | `password123` |
+| **Student** | `student1@edustream.com` | `password123` |
 
 ---
 
